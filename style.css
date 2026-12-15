@@ -73,7 +73,7 @@ header h3 {
     padding: 3px;
     margin: 3px;
     justify-content: center;
-    gap: 12rem;
+    gap: 5rem;
     display: flex;
     flex-wrap: wrap;
 }
